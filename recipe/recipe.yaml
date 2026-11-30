@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.6.0"
+  version: "0.6.1"
 
 package:
   name: django-pydantic-field
@@ -10,7 +10,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/d/django-pydantic-field/django_pydantic_field-${{ version }}.tar.gz
-    sha256: bfeda1d07ba9b528aba57b60bc4d9484f861afecca9cc337e20725d244192bed
+    sha256: db4e1be601ea733cdafed86b197e3b1fb720255780a8edf896f246692da7b247
 
 build:
   number: 0
